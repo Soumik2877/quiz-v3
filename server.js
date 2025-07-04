@@ -12,7 +12,7 @@ app.use(bodyParser.json());
 app.use(express.static(path.join(__dirname, 'public')));
 
 // MongoDB Connection
-mongoose.connect('mongodb://127.0.0.1:27017/quizdb', {
+mongoose.connect('mongodb+srv://soumikproject2003:soumik1234@quiz.x5zhrcx.mongodb.net/?retryWrites=true&w=majority&appName=quiz', {
   useNewUrlParser: true,
   useUnifiedTopology: true,
 });
