@@ -1,0 +1,17 @@
+body {
+    font-family: Arial;
+    max-width: 600px;
+    margin: auto;
+    padding: 20px;
+  }
+  input, button {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0;
+  }
+  button {
+    background: #007BFF;
+    color: white;
+    border: none;
+  }
+  

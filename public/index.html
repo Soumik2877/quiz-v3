@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Info</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>Enter Your Details</h2>
+  <form id="student-form">
+    <input type="text" id="name" placeholder="Name" required><br>
+    <input type="text" id="className" placeholder="Class" required><br>
+    <input type="text" id="section" placeholder="Section" required><br>
+    <input type="text" id="rollNo" placeholder="Roll No" required><br>
+    <button type="submit">Start Quiz</button>
+  </form>
+
+  <script>
+    document.getElementById("student-form").addEventListener("submit", function(e) {
+      e.preventDefault();
+      const name = document.getElementById("name").value;
+      const className = document.getElementById("className").value;
+      const section = document.getElementById("section").value;
+      const rollNo = document.getElementById("rollNo").value;
+
+      localStorage.setItem("studentInfo", JSON.stringify({ name, className, section, rollNo }));
+      window.location.href = "quiz.html";
+    });
+  </script>
+</body>
+</html>
