@@ -5,7 +5,7 @@ const studentSchema = new mongoose.Schema({
   className: String,
   section: String,
   rollNo: String,
-  answers: [String],
+  answers: [[String]],
   score: Number,
   submittedAt: {
     type: Date,

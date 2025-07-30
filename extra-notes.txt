@@ -1,0 +1,129 @@
+#target : mongodb-macos-aarch64-8.0.11
+#destination : /Users/soumikchattterjee
+present working directory : pwd
+check for environment variabe : ls -al
+need to set path on .zshrc
+if .zshrc is not present then create one using : touch .zshrc
+Set path using the command below : 
+1.)  open .zshrc 
+[a textfile will open copy the below export line ]
+export PATH=${PATH}:/Users/soumikchattterjee/mongodb-macos-aarch64-8.0.11/bin
+2.) source .zshrc
+
+Now create data directory : 
+sudo mkdir -p data/db
+
+github repository: 
+
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/Soumik2877/quiz-system2.git
+git push -u origin main
+
+
+scoring logic :
+
+ for (let i = 0; i < key.length; i++) {
+    const correct = key[i];
+    const given = answers[i] ?? (Array.isArray(correct) ? [] : "");
+
+    if (Array.isArray(correct)) {
+      totalMarks += 2;
+      const ok = correct.length === given.length && correct.every(v => given.includes(v));
+      if (ok) score += 2;
+    } else {
+      totalMarks += 1;
+      if (typeof given === "string" && given.toLowerCase().trim() === correct) {
+        score += 1;
+      }
+    }
+
+Submit logic:
+
+// Submit route
+// app.post('/submit', async (req, res) => {
+//   const { name, className, section, rollNo, answers } = req.body;
+
+//   // const correctAnswers = ['b', 'b', 'c', 'b', 'c', 'c', 'b', 'c', 'b', 'c'];
+
+//   const correctAnswersByClass = {
+//     "3": [
+//       "c","c","b","c","c","b","a","c","b","b","b","d","c","b","c",   // MCQ (1‑10)
+//       ["a","b","c"],["a","b","c"],["a","b"],["a","b"],["a","b","c"],["a","b"],["a","c"],["a","b"],["a","b","d"],["a","b","c"],// MSQ (11‑20)
+//        "a","a","a","c","d"
+//     ],
+//     "4": [
+//       "c","a",
+//       ["b","d"],
+//     ],
+//     "10": [
+//       "b","b","a","c","d","c","b","a","c","b",
+//       ["a","c"],["b","d"],["a","d"],["b","c"],["a","b"],
+//       ["c","d"],["a","b","d"],["b","c","d"],["a","c","d"],["a","b","c"]
+//     ]
+//   };
+//   const key = correctAnswersByClass[className];
+//   if (!key) return res.status(400).json({ error: 'Unknown class' });
+
+
+//   let score       = 0;   // marks obtained
+//   let totalMarks  = 0;   // maximum possible (optional)
+
+//     /* key = array of correct answers (strings for MCQ, arrays for MSQ)
+//    answers = array sent by client */
+//   for (let i = 0; i < key.length; i++) {
+//     const correct = key[i];
+//     const given   = answers[i] ?? (Array.isArray(correct) ? [] : "");
+
+//   if (Array.isArray(correct)) {
+//     // ── MSQ worth 2 marks ─────────────────────────────
+//     totalMarks += 2;
+
+//     const ok = correct.length === given.length &&
+//                correct.every(v => given.includes(v));
+//     if (ok) score += 2;
+
+//   } else {
+//     // ── MCQ worth 1 mark ─────────────────────────────
+//     totalMarks += 1;
+
+//     if (typeof given === "string" &&
+//         given.toLowerCase().trim() === correct) {
+//       score += 1;
+//     }
+//   }
+// }
+// /* send both scores if you like */
+// res.json({ score, totalMarks });
+
+// const normalizedAnswers = req.body.answers.map(ans => {
+//   if (Array.isArray(ans)) return ans.length > 0 ? ans.join(",") : "";
+//   return typeof ans === "string" ? ans : "";
+// });
+
+//   const student = new Student({
+//     name,
+//     className,
+//     section,
+//     rollNo,
+//     answers: normalizedAnswers,
+//     score,
+//   });
+
+//   await student.save();
+//   res.json({ message: 'Submission successful', score });
+// });
+
+
+Server Start logic:
+
+// Start server
+// app.listen(PORT, () => {
+//   console.log(`Server running at http://localhost:${PORT}`);
+// });
+
+Starting IP address:
+//console.log(`Server running at http://192.168.1.33:${PORT}`);
+//console.log(`Server running at http://localhost:${PORT}`);

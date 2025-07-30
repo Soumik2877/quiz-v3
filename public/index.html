@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!-- <!DOCTYPE html>
 <html>
 <head>
   <title>Student Info</title>
@@ -27,4 +27,84 @@
     });
   </script>
 </body>
+</html> -->
+
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Info</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="box1">
+  <div class="card">
+    
+    <div class="logo-container">
+      <img src="logo1.png" alt="Logo 1">
+      <img src="logo2.png" alt="Logo 2">
+    </div>
+
+    <h2>Module Test 1A</h2>
+
+    <form id="student-form">
+      <input type="text" id="name" placeholder="Full Name" required>
+      
+      <select id="className" required>
+        <option value="">Select Class</option>
+        <option value="3">Class 3</option>
+        <option value="4">Class 4</option>
+        <option value="5">Class 5</option>
+        <option value="6">Class 6</option>
+        <option value="7">Class 7</option>
+        <option value="8">Class 8</option>
+        <option value="9">Class 9</option>
+        <option value="10">Class 10</option>
+      </select>
+      
+      <input type="text" id="section" placeholder="Section" required>
+      <input type="text" id="rollNo" placeholder="Roll Number" required>
+      
+      <button type="submit">Start Quiz</button>
+    </form>
+  </div>
+
+  <div class="card" id="quiz-rule">
+    <h2>Quiz Rules : </h2>
+    <ol>
+  <li>Read all questions carefully before answering.</li>
+  <li>You have 60 minutes to complete the quiz.</li>
+  <li>Your paper is divided into two levels based on their difficulties: 
+  <ol>
+    <li>Yellow Paper : Multiple Choice Question <br>[15 questions(1 mark each)]</li>
+    <li>Pink Paper : <ul><li>Part 1 : Multiple Selection Type Questions<br>[10 question(2 marks each)]</li><li>Part 2 : Assertion and Reasoning<br>[5 questions(1 mark each)]</li></ul>  </li>
+ </ol>
+ </li>
+  <li>Do not switch tabs during the quiz — it may auto-submit.</li>
+  <li>Your answers will be submitted automatically when the timer ends.</li>
+</ol>
+
+  </div>
+</div>
+</body>
 </html>
+
+
+  <script>
+    document.getElementById("student-form").addEventListener("submit", function(e) {
+      e.preventDefault();
+      const name = document.getElementById("name").value.toUpperCase();
+      const className = document.getElementById("className").value;
+      const section = document.getElementById("section").value.toUpperCase();
+      const rollNo = document.getElementById("rollNo").value;
+
+      localStorage.setItem("studentInfo", JSON.stringify({ name, className, section, rollNo }));
+      window.location.href = "quiz.html";
+    });
+  </script>
+</body>
+</html>
+
+
+
+

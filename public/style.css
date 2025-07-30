@@ -1,4 +1,4 @@
-body {
+/* body {
     font-family: Arial;
     max-width: 600px;
     margin: auto;
@@ -14,4 +14,239 @@ body {
     color: white;
     border: none;
   }
+   */
+
+   body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f2f6fc;
+    margin: 0;
+    padding: 40px 0;
+  }
   
+  .card {
+    max-width: 600px;
+    margin: auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+  }
+  
+  #quiz-rule {
+    height: 449.5px;
+    margin-top: 0px;
+  }
+  
+  h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+  }
+  
+  input, select, button {
+    
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    box-sizing: border-box;
+  }
+  
+  button {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+  
+  button:hover {
+    background-color: #218838;
+  }
+  
+  .question-block {
+    margin-bottom: 25px;
+    padding: 15px 20px;
+    border-radius: 8px;
+    background: #f9f9f9;
+    border-left: 5px solid #007bff;
+  }
+  
+  .question-block p {
+    font-weight: 600;
+    margin-bottom: 10px;
+  }
+  
+  /* .option-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: #333;
+  } */
+  
+  .option-label {
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    gap: 12px;
+    padding: 16px;
+    margin: 12px 0;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    background: #fff;
+    cursor: pointer;
+    font-weight: 570;
+    font-size: 15px;
+    text-align: center;
+    transition: all 0.2s ease-in-out;
+    position: relative;
+  }
+  
+  .option-label:hover {
+    border-color: #007bff;
+    background-color: #f0f8ff;
+    transform: scale(1.02);
+  }
+  
+  .option-label input[type="radio"] {
+    display: none;
+  }
+  
+  .option-letter {
+    font-weight: bold;
+    margin-right: 8px;
+    color: #007bff;
+  }
+  
+  /* Default option styling */
+.option-label {
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    gap: 12px;
+    padding: 16px;
+    margin: 12px 0;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    background: #fff;
+    cursor: pointer;
+    font-weight: 570;
+    font-size: 15px;
+    text-align: center;
+    transition: all 0.25s ease-in-out;
+    position: relative;
+  }
+  
+  /* Remove default radio button */
+  .option-label input[type="radio"] {
+    display: none;
+  }
+  
+  /* Highlight on hover */
+  .option-label:hover {
+    border-color: #007bff;
+    background-color: #f0f8ff;
+    transform: scale(1.02);
+  }
+  
+  /* ✅ NEW: Highlight selected option */
+  .option-label:has(input[type="radio"]:checked) {
+    background-color: #007bff;
+    color: #fff;
+    border-color: #0056b3;
+    transform: scale(1.03);
+  }
+  
+  .option-label:has(input[type="radio"]:checked) .option-letter {
+    color: #fff;
+  }
+
+
+  .option-label input[type="checkbox"] {
+    display: none;
+  }
+
+   /* Highlight on hover */
+   .option-label:hover {
+    border-color: #007bff;
+    background-color: #f0f8ff;
+    transform: scale(1.02);
+  }
+
+   /* ✅ NEW: Highlight selected option */
+   .option-label:has(input[type="checkbox"]:checked) {
+    background-color: #007bff;
+    color: #fff;
+    border-color: #0056b3;
+    transform: scale(1.03);
+  }
+  
+  .option-label:has(input[type="checkbox"]:checked) .option-letter {
+    color: #fff;
+  }
+  
+  /* Letter styling */
+  .option-letter {
+    font-weight: bold;
+    margin-right: 8px;
+    color: #007bff;
+  }
+  
+  input[type="radio"] {
+    transform: scale(1.2);
+    accent-color: #007bff;
+  } 
+  .logo-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+    margin-bottom: 20px;
+  }
+  
+  .logo-container img {
+    height: 60px;
+    width: auto;
+    object-fit: contain;
+  }
+
+  .section-heading {
+    font-size: 24px;
+    font-weight: bold;
+    padding: 12px 20px;
+    margin: 5px 0 10px;
+    border-radius: 8px;
+    display: inline-block;
+  }
+  .yellow { background: #fff8b3; color: #333; }   /* pale yellow paper */
+  .pink   { background: #ffd0e1; color: #333; }   /* pale pink paper  */
+  
+  .question-block { margin-bottom: 18px; }
+  
+
+  .box1{
+    display: flex;
+    flex-direction: row;
+  }
+  li{
+    padding-top: 5px;
+    padding-bottom: 5px;
+  }
+
+  li ul:li{
+    padding-top: 5px;
+    padding-bottom: 5px;
+  }
+
+  #question-box{
+    max-width: 650px;
+    border : 2px solid black;
+  }
+  #name, #section {
+    text-transform: uppercase;
+  }
